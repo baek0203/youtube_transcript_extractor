@@ -1,0 +1,97 @@
+#ai-transcript-panel {
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.ai-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #333;
+}
+
+.ai-header button {
+  background: none;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.ai-header button:hover {
+  color: #fff;
+  background: #333;
+}
+
+.ai-scroll {
+  overflow-y: auto;
+  max-height: 350px;
+}
+
+.ai-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ai-scroll::-webkit-scrollbar-track {
+  background: #222;
+  border-radius: 3px;
+}
+
+.ai-scroll::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 3px;
+}
+
+.ai-loading {
+  padding: 20px;
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+}
+
+.ai-seg {
+  padding: 10px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #ccc;
+  margin-bottom: 4px;
+  transition: background 0.2s;
+}
+
+.ai-seg:hover {
+  background: #222;
+}
+
+.ai-seg.active {
+  background: #1a3a5c;
+  border-left: 3px solid #3ea6ff;
+}
+
+.ai-time {
+  font-size: 11px;
+  color: #3ea6ff;
+  margin-bottom: 4px;
+  display: inline-block;
+  background: rgba(62, 166, 255, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.ai-text {
+  line-height: 1.5;
+  color: #eee;
+}

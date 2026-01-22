@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Transcript Viewer",
+  "version": "1.0",
+  "description": "View YouTube video transcripts segmented by 20-30 seconds",
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://youtube.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/watch*", "https://youtube.com/watch*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
